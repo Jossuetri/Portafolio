@@ -18,9 +18,9 @@ import {
 // ---------- EDITA AQUÍ TU INFORMACIÓN ----------
 
 export const PROFILE = {
-  name: "Jossue Aleajandro Eugenio Triana",
+  name: "Jossue Alejandro Eugenio Triana",
   initials: "JA",
-  role: "DESARROLLADOR FULL-STACK & ANALISTA DE DATOS",
+  role: "DESARROLLADOR JUNIOR & ANALISTA DE DATOS",
   tagline:
     "Construyo aplicaciones web y móviles y convierto datos en decisiones, desde la base de datos hasta el dashboard.",
   email: "jossue.eugenio16@gmail.com",
@@ -51,12 +51,12 @@ export const NAV_LINKS = [
 ];
 
 export const TECH_STACK = [
-  { name: "Laravel", short: "Lv" },
-  { name: "Angular", short: "Ng" },
-  { name: "Java (Android)", short: "Jv" },
-  { name: "PostgreSQL", short: "PG" },
-  { name: "Python (pandas)", short: "Py" },
-  { name: "Power BI", short: "BI" },
+  { name: "Laravel", short: "Lv", color: "#f87171" },
+  { name: "Angular", short: "Ng", color: "#dd0031" },
+  { name: "Java (Android)", short: "Jv", color: "#f89820" },
+  { name: "PostgreSQL", short: "PG", color: "#60a5fa" },
+  { name: "Python (pandas)", short: "Py", color: "#facc15" },
+  { name: "Power BI", short: "BI", color: "#f2c811" },
 ];
 
 export const HERO_STATS = [
@@ -65,14 +65,16 @@ export const HERO_STATS = [
 ];
 
 export const ABOUT_META = [
-  { icon: User, label: "Nombre", value: PROFILE.name },
-  { icon: MapPin, label: "Ubicación", value: PROFILE.location },
-  { icon: Mail, label: "Email", value: PROFILE.email },
+  { icon: User, label: "Nombre", value: PROFILE.name, bubbleColor: "#60a5fa", corner: "br" },
+  { icon: MapPin, label: "Ubicación", value: PROFILE.location, bubbleColor: "#a78bfa", corner: "bl" },
+  { icon: Mail, label: "Email", value: PROFILE.email, bubbleColor: "#f472b6", corner: "tr" },
   {
     icon: CircleCheck,
     label: "Disponibilidad",
     value: PROFILE.available ? "Disponible para prácticas" : "No disponible",
     accent: PROFILE.available,
+    bubbleColor: "#34d399",
+    corner: "tl",
   },
 ];
 

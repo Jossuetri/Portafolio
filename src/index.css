@@ -30,6 +30,104 @@ html {
   scroll-padding-top: 5rem;
 }
 
+main > section {
+  scroll-margin-top: 5rem;
+}
+
+main > section:nth-of-type(even) {
+  background: linear-gradient(115deg, rgb(18 22 42 / 58%), rgb(11 14 26 / 28%));
+}
+
+.tech-chip {
+  border: 1px solid color-mix(in srgb, var(--tech-color) 35%, transparent);
+  transition:
+    color 180ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
+}
+
+.tech-chip:hover,
+.tech-chip:focus-visible {
+  transform: translateY(-2px);
+  border-color: var(--tech-color);
+  background-color: color-mix(in srgb, var(--tech-color) 13%, var(--color-surface));
+  color: var(--tech-color);
+  box-shadow: 0 0 18px color-mix(in srgb, var(--tech-color) 22%, transparent);
+}
+
+.tech-float {
+  animation: tech-float 5.5s ease-in-out infinite;
+}
+
+.meta-card {
+  position: relative;
+  isolation: isolate;
+  border: 1px solid rgb(255 255 255 / 5%);
+  transition: border-color 180ms ease, background-color 180ms ease;
+}
+
+.meta-card:hover {
+  border-color: color-mix(in srgb, var(--meta-color) 35%, transparent);
+  background-color: color-mix(in srgb, var(--meta-color) 5%, var(--color-surface));
+}
+
+.meta-card::before {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  border-radius: inherit;
+  content: "";
+  pointer-events: none;
+  opacity: 0.75;
+}
+
+.meta-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.meta-corners-br::before {
+  background:
+    linear-gradient(var(--meta-color), var(--meta-color)) right bottom / 1px 42% no-repeat,
+    linear-gradient(var(--meta-color), var(--meta-color)) right bottom / 42% 1px no-repeat;
+}
+
+.meta-corners-bl::before {
+  background:
+    linear-gradient(var(--meta-color), var(--meta-color)) left bottom / 1px 42% no-repeat,
+    linear-gradient(var(--meta-color), var(--meta-color)) left bottom / 42% 1px no-repeat;
+}
+
+.meta-corners-tr::before {
+  background:
+    linear-gradient(var(--meta-color), var(--meta-color)) right top / 1px 42% no-repeat,
+    linear-gradient(var(--meta-color), var(--meta-color)) right top / 42% 1px no-repeat;
+}
+
+.meta-corners-tl::before {
+  background:
+    linear-gradient(var(--meta-color), var(--meta-color)) left top / 1px 42% no-repeat,
+    linear-gradient(var(--meta-color), var(--meta-color)) left top / 42% 1px no-repeat;
+}
+
+.meta-icon-bubble {
+  border: 1px solid color-mix(in srgb, var(--meta-color) 45%, transparent);
+  background: radial-gradient(circle at 30% 25%, color-mix(in srgb, var(--meta-color) 24%, transparent), transparent 72%), var(--color-surface-2);
+  box-shadow: 0 0 20px color-mix(in srgb, var(--meta-color) 16%, transparent);
+}
+
+@keyframes tech-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
 body {
   margin: 0;
   min-width: 320px;
@@ -43,5 +141,13 @@ body {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .tech-chip {
+    transition: none;
+  }
+
+  .tech-float {
+    animation: none;
   }
 }
