@@ -114,6 +114,7 @@ export const PROJECTS = [
   {
     title: "Sistema de gestión de inventario",
     tag: "Laravel",
+    technologies: ["Laravel", "PHP", "Angular", "TypeScript", "PostgreSQL"],
     tagColor: "#F87171",
     desc: "Aplicación web para controlar productos, entradas y salidas de stock, con API REST, frontend en Angular y PostgreSQL.",
     image: "", demo: "", repo: "",
@@ -121,6 +122,7 @@ export const PROJECTS = [
   {
     title: "App Android de gestión de tareas",
     tag: "Java",
+    technologies: ["Java", "Android", "MVVM"],
     tagColor: "#4ADE80",
     desc: "App nativa para crear, organizar y dar seguimiento a tareas, construida con arquitectura MVVM.",
     image: "", demo: "", repo: "",
@@ -128,6 +130,7 @@ export const PROJECTS = [
   {
     title: "Análisis de sismos en Santander",
     tag: "Python",
+    technologies: ["Python", "pandas", "scikit-learn"],
     tagColor: "#60A5FA",
     desc: "Análisis de datos sísmicos y modelo de predicción para apoyar decisiones de construcción en el área de Santander.",
     image: "", demo: "", repo: "",
@@ -135,9 +138,10 @@ export const PROJECTS = [
   {
     title: "Control de gastos y ahorros",
     tag: "React",
+    technologies: ["React", "JavaScript", "CSS"],
     tagColor: "#0031d2",
     desc: "Seguimiento de mis gastos personales y metas de ahorro, con categorías y visualizaciones para entender en qué se va el dinero.",
-    image: "", demo: "", repo: "",
+    image: "/Captura%20de%20pantalla%202026-10-06%20085051.png", demo: "", repo: "",
   },
 ];
 

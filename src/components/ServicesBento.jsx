@@ -3,15 +3,15 @@ import { SERVICES_BENTO } from "../data";
 function BentoCard({ icon: Icon, title, desc, large }) {
   return (
     <div
-      className={`rounded-2xl border border-white/10 bg-surface p-6 transition-colors hover:border-accent/40 ${
+      className={`rounded-2xl border border-[rgba(255,255,255,0.08)] bg-[rgba(255,255,255,0.03)] p-6 backdrop-blur-[12px] transition-all duration-200 hover:border-[rgba(255,122,61,0.3)] hover:bg-[rgba(255,255,255,0.06)] ${
         large ? "sm:p-8" : ""
       }`}
     >
-      <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-gradient-to-br from-accent to-accent-2 text-bg">
+      <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg border border-[rgba(255,122,61,0.35)] bg-[rgba(255,122,61,0.12)] text-[#FF7A3D] shadow-[inset_0_1px_8px_rgba(255,122,61,0.12)]">
         <Icon size={18} />
       </div>
-      <h3 className={`font-semibold ${large ? "text-lg" : ""}`}>{title}</h3>
-      <p className="mt-2 text-sm text-muted">{desc}</p>
+      <h3 className={`font-semibold text-white ${large ? "text-lg" : ""}`}>{title}</h3>
+      <p className="mt-2 text-sm text-[#94A3B8]">{desc}</p>
     </div>
   );
 }
